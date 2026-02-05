@@ -1,0 +1,7 @@
+langchain
+langchain-community
+chromadb
+streamlit
+pypdf
+google-generativeai
+python-dotenv
